@@ -1,2 +1,3 @@
 # achievement-playground
-Small personal repo for practicing GitHub workflows: issues, branches, pull requests.
+
+A small repo for practicing the GitHub workflow: issues, branches, pull requests and merges.
